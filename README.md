@@ -5,4 +5,4 @@ Entry for the make.fun bounty
 (program/v1, one out-of-office auto-reply line, 200 characters max).
 
 `main.py` writes the line to `/output/entry.txt` and prints it.
-The line is 166 characters. Standard library only, deterministic.
+The line is 119 characters. Standard library only, deterministic.

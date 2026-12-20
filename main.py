@@ -7,9 +7,9 @@ Writes the single reply line (under 200 characters) to
 import os
 
 LINE = (
-    "I'm out of office until Monday. For anything urgent, please "
-    "contact my houseplant: it has full authority, better "
-    "availability, and has never once scheduled a meeting."
+    "I'm out until Monday. Urgent? My houseplant has full "
+    "authority, better availability, and has never scheduled "
+    "a meeting."
 )
 
 
